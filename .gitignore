@@ -1,0 +1,6 @@
+# IDE·빌드·OS 파일
+.idea/
+*.iml
+.DS_Store
+out/
+*.class
